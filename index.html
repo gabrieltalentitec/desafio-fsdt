@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POSTECH - FULLSTACK</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Faixa de topo -->
+  <header class="hero">
+    <div class="hero__inner">
+      <h1 class="hero__title">POSTECH - FULLSTACK</h1>
+      <p class="hero__subtitle">Desafio aula inaugural</p>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="wrapper">
+    <section class="card">
+      <h2 class="card__title">Informações do grupo</h2>
+
+      <form id="groupForm" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="name1" class="label">Nome</label>
+          <input id="name1" name="name1" type="text" class="input" placeholder="Nome" />
+        </div>
+
+        <div class="field">
+          <label for="name2" class="label">Nome</label>
+          <input id="name2" name="name2" type="text" class="input" placeholder="Nome" />
+        </div>
+
+        <div class="field">
+          <label for="name3" class="label">Nome</label>
+          <input id="name3" name="name3" type="text" class="input" placeholder="Nome" />
+        </div>
+
+        <div class="field">
+          <label for="name4" class="label">Nome</label>
+          <input id="name4" name="name4" type="text" class="input" placeholder="Nome" />
+        </div>
+
+        <div class="field">
+          <label for="name5" class="label">Nome</label>
+          <input id="name5" name="name5" type="text" class="input" placeholder="Nome" />
+        </div>
+
+        <div class="field">
+          <label for="message" class="label">História do grupo</label>
+          <textarea id="message" name="message" class="textarea" placeholder="Escreva aqui a história do grupo"></textarea>
+        </div>
+
+        <div class="card__footer">
+          <button id="submitBtn" type="submit" class="btn btn--primary">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

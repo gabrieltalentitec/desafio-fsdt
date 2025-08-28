@@ -1,0 +1,185 @@
+:root {
+    --bg-page: #eeeeee;
+    /* fundo geral cinza claro */
+    --bg-hero: #141416;
+    /* faixa superior quase preta */
+    --text-primary: #ffffff;
+    --text-heading: #1a1a1a;
+    --text-muted: #6f6f72;
+    --card-bg: #ffffff;
+    --card-border: #ececef;
+    --input-bg: #f6f6f7;
+    --input-border: #e7e7ea;
+    --input-focus: #c9c9cf;
+    --btn-red: #d72525;
+    /* botão vermelho */
+    --btn-red-hover: #c11f1f;
+    --radius-lg: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 10px 24px rgba(0, 0, 0, .06);
+    --font: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font);
+    background: var(--bg-page);
+    color: #222;
+}
+
+/* Faixa superior */
+.hero {
+    background: var(--bg-hero);
+    padding: 48px 20px 64px;
+}
+
+.hero__inner {
+    max-width: 980px;
+    text-align: center;
+    margin: 0 auto;
+    margin-left: 17%;
+}
+
+.hero__title {
+    margin: 0;
+    color: var(--text-primary);
+    letter-spacing: .4px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.hero__subtitle {
+    margin: 8px 10 0;
+    color: var(--text-primary);
+    opacity: .9;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Wrapper para centralizar o card e criar "recorte" semelhante ao mock */
+.wrapper {
+    max-width: 980px;
+    margin: -40px auto 56px;
+    /* sobe o card um pouco sobre a faixa */
+    padding: 0 20px;
+}
+
+/* Card */
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    padding: 28px 28px 18px;
+    width: 60%;
+
+    margin: 0 auto;
+    /* centraliza horizontalmente */
+}
+
+.card__title {
+    margin: 0 0 18px;
+    color: var(--text-heading);
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 12px;
+}
+
+/* Campos */
+.field {
+    margin-bottom: 16px;
+}
+
+.label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: #a1a1a8;
+}
+
+.input:focus,
+.textarea:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 3px rgba(59, 59, 68, 0.06);
+    background: #fff;
+}
+
+.textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Rodapé do card */
+.card__footer {
+    border-top: 1px solid var(--card-border);
+    padding: 18px 0 4px;
+}
+
+/* Botão principal vermelho largo */
+.btn {
+    display: inline-block;
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform .05s ease, opacity .15s ease, background-color .15s ease;
+}
+
+.btn--primary {
+    background: var(--btn-red);
+    color: #fff;
+}
+
+.btn--primary:hover {
+    background: var(--btn-red-hover);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn[disabled] {
+    opacity: .7;
+    cursor: not-allowed;
+}
+
+/* Pequenas melhorias responsivas */
+@media (min-width: 640px) {
+    .card {
+        padding: 32px 32px 20px;
+    }
+
+    .card__title {
+        font-size: 17px;
+    }
+}
